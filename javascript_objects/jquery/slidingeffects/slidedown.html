@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    
+    <div class="div1"> click here to slide down</div>
+    <div class="div2"> welcome to slide down</div>
+    <style>
+        .div1{
+            padding: 150px;
+            background-color: aqua;
+            text-align: center;
+            border: solid 1px black;
+           
+        }
+        .div2{
+            padding: 150px;
+            background-color: aqua;
+            text-align: center;
+            border: solid 1px black;
+            display: none;
+           
+        }
+      
+       
+    </style>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $(".div1").click(function(){
+                $(".div2").slideDown(2000);
+            })
+6
+        })
+    </script>
+</body>
+
+</html>

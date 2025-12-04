@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="result"></h1>
+    <script>
+        function Addition(x,y){
+            return x+y;
+        }
+        document.getElementById("sum").innerHTML=Addition(1,2);
+
+        // using arrow function
+        const Add =(a,b) => {
+            return a+b;
+        }
+        document.getElementById("result").innerHTML=Add(2,3);
+    </script>
+    
+</body>
+</html>

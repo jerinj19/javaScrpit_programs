@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <button id="button_click">click here to login</button>
+    <div id="login_container">
+        <h1>Enter your login details</h1>
+        <div id="div1">
+            <label for="">username</label>
+            <input type="text" placeholder="enter your username">
+
+        </div>
+        <div>
+            <label for="">password</label>
+            <input type="password" placeholder="enter your password">
+
+        </div>
+    </div>
+    <style>
+        #login_container {
+            text-align: center;
+            margin-top: 150px;
+            background-color: grey;
+            width: 450px;
+            height: 400px;
+            display: none;
+            margin-left: 450px;
+           
+        }
+        #button_click{
+            margin-left: 200px;
+            margin-top: 250px;
+
+        }
+    </style>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $("button").click(function () {
+                $("#login_container").fadeIn(1000);
+            })
+        })
+    </script>
+
+</body>
+
+</html>

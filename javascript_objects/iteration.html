@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="result"></h1>
+    
+    <script>
+        const employee={
+            name:"Teena",
+            company:"Luminar",
+            place:"Cochin",
+            mobile:9539382756
+        }
+        let data =" ";
+        for(let i in employee){
+            console.log(employee[i]);
+            document.getElementById("result").innerHTML+=employee[i]+"<br>";
+        }
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>introduction to the fadein properties </h1>
+    <button>click here to fade in </button>
+    <div id="jerin"></div>
+    <style>
+        #jerin{
+            background-color: blueviolet;
+            width: 150px;
+            height: 150px;
+            margin-top: 30px;
+            display: none;
+
+        }
+    </style>
+       <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+       <script>
+        $(document).ready(function(){
+            $("button").click(function(){
+                $("#jerin").fadeIn(1000);
+            })
+        })
+       </script>
+</body>
+</html>

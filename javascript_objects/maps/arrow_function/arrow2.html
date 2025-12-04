@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="sum"></h1>
+    <h1 id="min"></h1>
+    <h1 id="mul"></h1>
+    <h1 id="div"></h1>
+    <script>
+        const Add=(a,b) =>{
+            return a+b;
+        }
+        document.getElementById("sum").innerHTML=Add(2,3)
+
+        const Minus=(a,b)=>{
+            return a-b;
+        }
+        document.getElementById("min").innerHTML=Minus(10,15)
+        const Multiply=(a,b)=>{
+            return a*b;
+        }
+        document.getElementById("mul").innerHTML=Multiply(5,10)
+
+        const divison=(a,b)=>{
+            return a/b;
+        }
+        document.getElementById("div").innerHTML=divison(10,2)
+    </script>
+</body>
+</html>
